@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BizNext - A Small Business Management System by TheBusinessKids">
+  <title>Dashboard | BizNext</title>
+  <link rel="icon" type="image/png" href="images/BizNext_Logo.png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-biz sticky-top shadow">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="images/BizNext_Logo_w_Background.png" alt="BizNext logo"><span>BizNext</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto gap-1">
+          <li class="nav-item"><a class="nav-link active" href="index.html" aria-current="page">Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="inventory.html">Inventory</a></li>
+          <li class="nav-item"><a class="nav-link" href="sales.html">Sales</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About BizNext</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+
+  <section class="hero-stack d-flex flex-column align-items-center text-center mb-5">
+      <img class="hero-logo mx-auto d-block" src="images/BizNext_Logo.png" alt="BizNext logo">
+      <div class="card hero-card w-100 mx-auto text-center">
+        <div class="card-body p-4 p-md-5">
+          <h1 class="display-5 fw-bold">Welcome to BizNext</h1><hr class="mx-auto">
+          <p class="mb-4">A simple, organized website for small business owners, student entrepreneurs, and online sellers to view their business information in one place.</p>
+          <div class="d-flex flex-wrap justify-content-center gap-2">
+            <a class="btn btn-biz btn-lg" href="inventory.html">View Inventory</a>
+            <a class="btn btn-biz-outline btn-lg" href="sales.html">View Sales</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mb-5">
+      <h2 class="h3 heading-pill mb-3">Business Summary</h2>
+            <div class="row g-3">
+        <div class="col-6 col-lg-3">
+          <div class="card accent h-100 text-center">
+            <div class="card-body">
+              <h3 class="h6 text-secondary">Total Sales</h3>
+              <p class="display-6 fw-semibold mb-0">₱1,435</p>
+              <small class="text-secondary">6 orders recorded</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="card accent h-100 text-center">
+            <div class="card-body">
+              <h3 class="h6 text-secondary">Orders</h3>
+              <p class="display-6 fw-semibold mb-0">6</p>
+              <small class="text-secondary">recorded this month</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="card accent h-100 text-center">
+            <div class="card-body">
+              <h3 class="h6 text-secondary">Products</h3>
+              <p class="display-6 fw-semibold mb-0">6</p>
+              <small class="text-secondary">items in inventory</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="card accent h-100 text-center">
+            <div class="card-body">
+              <h3 class="h6 text-secondary">Low-Stock Items</h3>
+              <p class="display-6 fw-semibold mb-0">2</p>
+              <small class="text-secondary">10 units or fewer</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="mb-5">
+      <h2 class="h3 heading-pill mb-3">Business Highlights</h2>
+      <div id="highlights" class="carousel slide carousel-fade rounded-4 overflow-hidden shadow" aria-label="Business highlights">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#highlights" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#highlights" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#highlights" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+
+          <div class="carousel-item active">
+            <div class="hl-slide row g-0">
+              <div class="slide-media col-md-5 icon" aria-hidden="true"><i class="bi bi-trophy-fill" style="color: #EFBF04 "></i></div>
+              <div class="slide-caption col-md-7">
+                <small class="slide-tag">Best seller</small>
+                <p class="h2 text-white my-2">Scented Candle</p>
+                <p class="mb-0">Earned ₱360 from 2 orders.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="hl-slide alt row g-0">
+              <div class="slide-media col-md-5 icon" aria-hidden="true"><i class="bi bi-exclamation-triangle-fill" style="color:#ff0000d0"></i></div>
+              <div class="slide-caption col-md-7">
+                <small class="slide-tag">Restock alert</small>
+                <p class="h2 text-white my-2">2 items need restocking</p>
+                <p class="mb-0">Handmade Tote Bag and Scented Candle are running low.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="hl-slide alt2 row g-0">
+              <div class="slide-media col-md-5 icon" aria-hidden="true"><i class="bi bi-cash-stack" style="color:#118C4F "></i></div>
+              <div class="slide-caption col-md-7">
+                <small class="slide-tag">Inventory value</small>
+                <p class="h2 text-white my-2">₱14,190</p>
+                <p class="mb-0">Total worth of everything on the shelves (price &times; stock).</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#highlights" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Previous</span></button>
+        <button class="carousel-control-next" type="button" data-bs-target="#highlights" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Next</span></button>
+      </div>
+    </section>
+
+    <section class="mb-5">
+      <div class="row g-4">
+        <div class="col-lg-7">
+          <h2 class="h3 heading-pill mb-3">Revenue by Product</h2>
+          <div class="card accent"><div class="card-body"><div class="mb-3"><div class="d-flex justify-content-between small fw-semibold"><span>Scented Candle</span><span>₱360</span></div><div class="progress" role="progressbar" aria-label="Scented Candle" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar progress-bar-striped" style="width:100%"></div></div></div><div class="mb-3"><div class="d-flex justify-content-between small fw-semibold"><span>Iced Coffee Bottle</span><span>₱255</span></div><div class="progress" role="progressbar" aria-label="Iced Coffee Bottle" aria-valuenow="71" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar progress-bar-striped" style="width:71%"></div></div></div><div class="mb-3"><div class="d-flex justify-content-between small fw-semibold"><span>Handmade Tote Bag</span><span>₱250</span></div><div class="progress" role="progressbar" aria-label="Handmade Tote Bag" aria-valuenow="69" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar progress-bar-striped" style="width:69%"></div></div></div><div class="mb-3"><div class="d-flex justify-content-between small fw-semibold"><span>Notebook Set</span><span>₱240</span></div><div class="progress" role="progressbar" aria-label="Notebook Set" aria-valuenow="67" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar progress-bar-striped" style="width:67%"></div></div></div><div class="mb-3"><div class="d-flex justify-content-between small fw-semibold"><span>Banana Chips Pack</span><span>₱180</span></div><div class="progress" role="progressbar" aria-label="Banana Chips Pack" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar progress-bar-striped" style="width:50%"></div></div></div><div class="mb-3"><div class="d-flex justify-content-between small fw-semibold"><span>Phone Case</span><span>₱150</span></div><div class="progress" role="progressbar" aria-label="Phone Case" aria-valuenow="42" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar progress-bar-striped" style="width:42%"></div></div></div></div></div>
+        </div>
+        <div class="col-lg-5">
+          <h2 class="h3 heading-pill mb-3">Low-Stock Alerts</h2>
+          <div class="card"><div class="list-group list-group-flush">
+            <div class="list-group-item d-flex justify-content-between align-items-center py-3"><span><strong>Scented Candle</strong><br><small class="text-secondary">Home</small></span><span class="badge text-bg-danger">5 left</span></div>
+            <div class="list-group-item d-flex justify-content-between align-items-center py-3"><span><strong>Handmade Tote Bag</strong><br><small class="text-secondary">Accessories</small></span><span class="badge text-bg-danger">8 left</span></div>
+          </div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mb-5">
+      <h2 class="h3 heading-pill mb-3">Recent Sales</h2>
+      <div class="table-responsive"><table class="table table-hover align-middle mb-0">
+        <thead><tr><th>Date</th><th>Customer</th><th>Product</th><th>Amount</th></tr></thead>
+        <tbody><tr><td>Oct 6, 2026</td><td>Mark Villanueva</td><td>Banana Chips Pack &times; 4</td><td>₱180</td></tr><tr><td>Oct 5, 2026</td><td>Liza Mendoza</td><td>Phone Case &times; 1</td><td>₱150</td></tr><tr><td>Oct 4, 2026</td><td>Paolo Dizon</td><td>Notebook Set &times; 2</td><td>₱240</td></tr><tr><td>Oct 3, 2026</td><td>Ana Cruz</td><td>Scented Candle &times; 2</td><td>₱360</td></tr><tr><td>Oct 2, 2026</td><td>John Reyes</td><td>Handmade Tote Bag &times; 1</td><td>₱250</td></tr></tbody>
+      </table></div>
+    </section>
+
+    <section>
+      <h2 class="h3 heading-pill mb-3">Explore BizNext</h2>
+      <div class="row g-3">
+        <div class="col-md-4"><div class="card h-100"><div class="card-body d-flex flex-column"><h3 class="h5">Inventory</h3><p>Browse products by category and add new items.</p><a class="btn btn-amber btn-sm mt-auto align-self-start" href="inventory.html">Go to Inventory &rarr;</a></div></div></div>
+        <div class="col-md-4"><div class="card h-100"><div class="card-body d-flex flex-column"><h3 class="h5">Sales</h3><p>View sales records and record a new sale.</p><a class="btn btn-amber btn-sm mt-auto align-self-start" href="sales.html">Go to Sales &rarr;</a></div></div></div>
+        <div class="col-md-4"><div class="card h-100"><div class="card-body d-flex flex-column"><h3 class="h5">About BizNext</h3><p>Learn about the purpose, objectives, and the team.</p><a class="btn btn-amber btn-sm mt-auto align-self-start" href="about.html">Go to About &rarr;</a></div></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer py-4 text-center">
+    <div class="container">
+      <div class="d-flex align-items-center justify-content-center gap-2 mb-2">
+        <img src="images/Biznext_Logo_B.png" alt="BizNext logo"><span class="fs-2 fw-semibold">BizNext</span>
+      </div>
+      <p> by </p> 
+      <b> TheBusinessKids </b>
+      <p class="mb-1">Jhun Rryche A. Ortega | Princess Rose S. Tupas | Sandranika Saputalo</p>
+      <p class="mb-0">CIT16233Z Final Project &copy; 2026</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
